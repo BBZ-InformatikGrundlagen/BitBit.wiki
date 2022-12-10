@@ -1,14 +1,15 @@
-Roboter Einhorn
+**Roboter Einhorn**
 
-Muss
-Fahren per Fernsteuerung
+**Muss**
+Fahren auf vorgegebenem Weg
 Hardware Unterbringung (Einhorn Körper)
 Einhorn Glitzer
 Feenstaub
 
 
 
-Soll
+**Soll**
+Fernsteuerung
 Bei zu grossem Abstand Fernsteuerung hinterherfahren "follow me"
 Freies Fahren
 Geräusch/nach anderem Micro:bit "rufen"
