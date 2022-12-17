@@ -2,16 +2,15 @@
 
 **Muss**
 * Fahren auf vorgegebenem Weg
+ > Modus 1, Vorprogrammierter Weg
+* Geräusch/nach anderem Micro:bit "rufen"
 * Hardware Unterbringung (Einhorn Körper)
-* Einhorn Glitzer
-* Feenstaub
-
-
 
 **Soll**
-* Fernsteuerung
-* Bei zu grossem Abstand Fernsteuerung hinterherfahren "follow me"
-* Freies Fahren
-* Geräusch/nach anderem Micro:bit "rufen"
-* Hübsch machen
-* Einhorn Glitzer schleuder
+* Modus 2: Fernsteuerung
+* Bei zu grossem Abstand Fernsteuerung hinterherfahren "follow me" (Kombiniert mit "rufen")
+
+**Wunsch**
+* Modus 3: Aufgezeichneter Linie folgen
+* Modus 4: Freies Fahren "Staubsaugerroboter"
+* Einhorn Glitzer (Konfetti, putzt sich besser) schleuder auf Knopfdruck
