@@ -8,6 +8,7 @@
 
 **Soll**
 * Modus 2: Fernsteuerung
+** Gestensteuerung über gyroskop Micro:Bit2
 * Bei zu grossem Abstand Fernsteuerung hinterherfahren "follow me" (Kombiniert mit "rufen")
 
 **Wunsch**
